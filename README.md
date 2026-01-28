@@ -1,4 +1,4 @@
-## Edu mail domain list for turkey
+## Edu mail domain list for Turkey
 - You can use this list for your mobile apps or for your other project..
 
 ## Türkiye için Edu mail uzantıları
